@@ -1,0 +1,1 @@
+Visualisation part of the Sim. Bokeh library is used to create an interactive animation in the browser. 
